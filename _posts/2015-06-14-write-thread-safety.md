@@ -2,6 +2,7 @@
 published: true
 title: Is the write() syscall thread safe?
 layout: post
+description: Can data from concurrent write() calls get interleaved? A look at what happens when threads write to the same file.
 keywords: write syscall linux
 ---
 

@@ -2,6 +2,7 @@
 published: true
 title: Brainfuck JIT
 layout: post
+description: Building a small just-in-time compiler for Brainfuck, from a sample program to the assembly it generates.
 keywords: brainfuck jit lightning compile
 ---
 

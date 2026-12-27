@@ -1,6 +1,7 @@
 ---
 title: Embed any HTML into tpc.googlesyndication.com
 layout: post
+description: A 2016 look at how Google’s ad-serving domain handled HTML in embedded frames.
 keywords: html xss cross site scripting tpc.googlesyndication.com google
 ---
 

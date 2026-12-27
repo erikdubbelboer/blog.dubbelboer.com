@@ -2,6 +2,7 @@
 published: true
 title: PHP shell_exec with a timeout
 layout: post
+description: Running a shell command from PHP with a time limit and handling processes that take too long.
 keywords: php exec timeout
 ---
 

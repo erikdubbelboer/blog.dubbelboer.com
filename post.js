@@ -1,3 +1,30 @@
+const game = document.querySelector('.game');
+if (game) {
+  // All the examples share the article width and the same internal resolution.
+  new ResizeObserver(([entry]) => {
+    const scale = entry.contentRect.width / game.querySelector('iframe').width;
+    document.querySelector('main').style.setProperty('--game-scale', scale);
+  }).observe(game);
+}
+
+function loadComments() {
+  const script = document.createElement('script');
+  script.src = 'https://erikscode.disqus.com/embed.js';
+  document.head.append(script);
+}
+
+if (!('IntersectionObserver' in window) || location.hash.startsWith('#comment-')) {
+  loadComments();
+} else {
+  const comments = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) {
+      comments.disconnect();
+      loadComments();
+    }
+  }, { rootMargin: '600px 0px' });
+  comments.observe(document.getElementById('disqus_thread'));
+}
+
 document.querySelectorAll('main :is(h1, h2, h3, h4, h5, h6)[id]').forEach(heading => {
   const link = document.createElement('a');
   link.className = 'section-link';

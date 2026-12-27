@@ -2,6 +2,7 @@
 published: true
 title: Blurring images in PHP
 layout: post
+description: Side-by-side examples of Gaussian blur, smoothing and custom convolution filters in PHP, with the code for each effect.
 keywords: php image blur filter
 ---
 
@@ -9,44 +10,44 @@ For my work I needed to blur parts of an image. PHP has several methods to do th
 
 Normal image
 ------------
-![normal](/images/blur/normal.png)
+![normal](/images/blur/normal.png){:width="800" height="600"}
 
 
 Gaussian filter
 ---------------
-![gaussian](/images/blur/gaussian.png)
+![gaussian](/images/blur/gaussian.png){:width="800" height="600" loading="lazy"}
 
 
 Gaussian filter times 20
 ------------------------
 This time I applied the gaussian filter 20 times in a row. This can be quite slow.
 
-![gaussian20](/images/blur/gaussian20.png)
+![gaussian20](/images/blur/gaussian20.png){:width="800" height="600" loading="lazy"}
 
 Smooth 0
 --------
 The [IMG_FILTER_SMOOTH](http://php.net/imagefilter) filter with a smoothness level of 0.
 
-![smooth0](/images/blur/smooth0.png)
+![smooth0](/images/blur/smooth0.png){:width="800" height="600" loading="lazy"}
 
 Smooth -2
 ---------
 The [IMG_FILTER_SMOOTH](http://php.net/imagefilter) filter with a smoothness level of -2.
 
-![smooth-2](/images/blur/smooth-2.png)
+![smooth-2](/images/blur/smooth-2.png){:width="800" height="600" loading="lazy"}
 
 
 Custom horizontal
 -----------------
 Using the [imageconvolution()](http://php.net/imageconvolution) function you can specify a custom convolution matrix. This allows you to do your own blurring. For example only in the horizontal direction.
 
-![custom-horizontal](/images/blur/custom-horizontal.png)
+![custom-horizontal](/images/blur/custom-horizontal.png){:width="800" height="600" loading="lazy"}
 
 Gaussian and smooth combined
 ----------------------------
 You can also combine some filters. This example combines the gaussian filter with a smoothness filter of level -4. This blurs a lot while still being fast.
 
-![gaussian-smooth-4-gaussian](/images/blur/gaussian-smooth-4-gaussian.png)
+![gaussian-smooth-4-gaussian](/images/blur/gaussian-smooth-4-gaussian.png){:width="800" height="600" loading="lazy"}
 
 
 The code

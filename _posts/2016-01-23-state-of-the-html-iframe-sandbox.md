@@ -2,6 +2,7 @@
 published: true
 title: State of the html iframe standbox (updated 2016-07-17)
 layout: post
+description: A 2016 comparison of iframe sandbox support across browsers, including popups, modal dialogs and how restrictions propagate.
 keywords: html html5 iframe sandbox allow-popups allow-popups-to-escape-sandbox allow-modals chrome firefox
 ---
 

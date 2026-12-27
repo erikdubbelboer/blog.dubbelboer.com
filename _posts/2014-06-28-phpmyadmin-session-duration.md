@@ -1,6 +1,7 @@
 ---
 title: phpMyAdmin session duration
 layout: post
+description: The two settings that control how long a phpMyAdmin session lasts and how to change them together.
 keywords: phpmyadmin session cookie timeout duration
 ---
 

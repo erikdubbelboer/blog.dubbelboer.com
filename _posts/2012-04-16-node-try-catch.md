@@ -1,6 +1,7 @@
 ---
 title: V8 performance inside try/catch
 layout: post
+description: A Node.js benchmark from 2012 comparing a loop inside a try/catch block with a loop in a separate function.
 keywords: nodejs javascript optimize v8
 ---
 

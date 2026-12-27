@@ -1,6 +1,7 @@
 ---
 title: sync.Pool vs chan pool
 layout: post
+description: Comparing sync.Pool with a buffered channel for reusing objects in Go, with benchmark results and source code.
 keywords: go golang sync Pool chan benchmark
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: PHP autoloader exception weirdness
 layout: post
+description: Why an exception from a PHP autoloader could turn into a fatal error, with a small example and a link to the PHP bug report.
 keywords: php class autoloader exception
 ---
 

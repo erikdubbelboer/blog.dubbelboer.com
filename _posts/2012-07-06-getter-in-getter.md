@@ -2,6 +2,7 @@
 published: true
 title: Weirdness in php getters/setters
 layout: post
+description: A small PHP example showing what happens when a getter tries to read the same property recursively.
 keywords: php getter setter
 ---
 

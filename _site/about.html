@@ -5,12 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>About Erik - Erik's Code</title>
+<link rel="canonical" href="https://blog.dubbelboer.com/about.html">
+<link rel="alternate" type="application/atom+xml" title="Erik's Code" href="/atom.xml">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 
 
-<meta name="description" content="Programming, performance and game development by Erik Dubbelboer.">
+<meta name="description" content="Profiles and links for Erik Dubbelboer, a programmer based in Tokyo, Japan.">
 <meta property="og:site_name" content="Erik's Code">
 <meta property="og:title" content="About Erik">
-<meta property="og:description" content="Programming, performance and game development by Erik Dubbelboer.">
+<meta property="og:description" content="Profiles and links for Erik Dubbelboer, a programmer based in Tokyo, Japan.">
 <meta property="og:url" content="https://blog.dubbelboer.com/about.html">
 
 <meta property="og:image" content="https://blog.dubbelboer.com/images/eriks-code.png">
@@ -18,9 +21,9 @@
 <meta property="og:type" content="website">
 
 <link rel="icon" href="/favicon.ico">
-<link href="/css/common.css" media="screen" rel="stylesheet" type="text/css">
-<link href="/css/pygments.css" media="screen" rel="stylesheet" type="text/css">
-</head>  
+
+<style media="screen">@font-face {  font-family: "Inter";  src: url("/fonts/inter.woff2") format("woff2");  font-weight: 100 900;  font-display: swap;}:root {  color-scheme: light dark;  --background: white;  --text: #292f36;  --heading: #1d2630;  --muted: #616e7c;  --link: #1767ad;  --underline: #accbe7;  --surface: #f5f7f9;  --border: #dce2e8;  --rule: #edf0f3;  --control-border: #ccd3db;  --code-background: #f6f8fa;  --code-border: #e0e5eb;}@media (prefers-color-scheme: dark) {  :root {    --background: #14181e;    --text: #d8dfe7;    --heading: #f2f5f9;    --muted: #a1afbe;    --link: #83befb;    --underline: #436a92;    --surface: #1b212a;    --border: #303946;    --rule: #242b34;    --control-border: #44505f;    --code-background: #1c222b;    --code-border: #343e4b;  }}body {  margin: 0;  color: var(--text);  background: var(--background);  font: 17px/1.65 "Inter", system-ui, sans-serif;  overflow-wrap: anywhere;}a {  color: var(--link);  text-decoration: none;  text-underline-offset: .16em;}a:hover, a:focus-visible {  text-decoration: underline;}nav, main {  max-width: 48rem;  margin: auto;  padding-inline: clamp(1rem, 5vw, 2rem);}header {  background: var(--surface);  border-bottom: 1px solid var(--border);}nav, .archive-heading, .posts a {  display: flex;  align-items: center;  justify-content: space-between;}nav {  min-height: clamp(4rem, 9vw, 5rem);  font-size: 15px;  font-weight: 500;}nav a, .archive-heading a {  display: flex;  align-items: center;  gap: .45em;  min-height: 44px;}.logo {  font-size: clamp(21px, 4vw, 24px);  font-weight: 700;  letter-spacing: -.025em;}main {  padding-block: clamp(1.5rem, 5vw, 2.75rem) 4rem;}h1, h2, h3 {  color: var(--heading);  line-height: 1.23;  letter-spacing: -.02em;  font-weight: 600;  text-wrap: balance;}h1 {  margin: 0;  font-size: clamp(1.75rem, 5vw, 2.125rem);}h2 {  font-size: 1.4em;  margin: 1.6em 0 .5em;}main :is(h1, h2, h3, h4, h5, h6)[id] {  scroll-margin-top: 1rem;}.section-link {  color: inherit;}.section-link:hover, .section-link:focus-visible {  text-decoration: none;}.section-link::after {  content: "\00a0#";  color: var(--link);  padding-right: .35em;  font-size: .85em;  font-weight: 400;}@media (hover: hover) {  .section-link::after {    opacity: 0;  }  :hover > .section-link::after, .section-link:focus-visible::after {    opacity: 1;  }}.archive-heading {  margin-bottom: .65rem;}.archive-heading a, .byline, .posts time {  color: var(--muted);  font-size: 14px;}.archive-heading a {  font-weight: 500;}.posts {  list-style: none;  padding: 0;  margin: 0;}.posts li {  border-top: 1px solid var(--rule);}.posts a {  margin-inline: -.75rem;  padding: .75rem;  gap: 1.25rem;  line-height: 1.45;  font-weight: 500;}@media (hover: hover) {  .posts a:hover {    background: var(--surface);    text-decoration: none;  }}.posts time {  flex: none;  font-weight: 400;  font-variant-numeric: tabular-nums;}@media (max-width: 40rem) {  .posts a {    flex-direction: column;    align-items: flex-start;    gap: .125rem;    padding-block: .625rem;  }}.byline {  margin: .75rem 0 1.5rem;}main p a {  text-decoration: underline;  text-decoration-color: var(--underline);}main p a:hover {  text-decoration-color: currentColor;}img, video, iframe {  max-width: 100%;}img, video {  height: auto;}.resizeimg {  display: block;  width: 100%;}iframe {  border: 0;}/* Keep game coordinates at the original size even on narrow screens. */.game {  aspect-ratio: 920 / 518;  overflow: hidden;}.game iframe {  display: block;  max-width: none;  transform-origin: top left;  transform: scale(var(--game-scale, 1));}figure {  margin: 1em 0;}code, pre {  font-family: ui-monospace, Menlo, monospace;}pre, .code-block {  background: var(--code-background);  margin: 1em 0;  border: 1px solid var(--code-border);  border-radius: 5px;  font-size: 14px;  line-height: 1.5;}pre {  overflow: auto;  padding: 1em;}.code-block {  display: flex;  align-items: flex-start;}.code-block pre {  flex: 1;  margin: 0;  padding-right: .5em;  background: none;  border: 0;}.code-block button {  display: grid;  place-items: center;  width: 40px;  height: 40px;  margin: 3px;  padding: 0;  background: none;  border: 0;  color: var(--muted);  opacity: 0;  pointer-events: none;}.code-block:focus-within button,.code-block button.copied {  opacity: 1;  pointer-events: auto;}@media (hover: hover) {  .code-block:hover button {    opacity: 1;    pointer-events: auto;  }  .code-block button:hover {    color: var(--link);    background: var(--border);  }}blockquote {  margin-inline: 0;  padding-left: 1em;  border-left: 3px solid var(--border);}table {  display: block;  overflow-x: auto;  border-collapse: collapse;  overflow-wrap: normal;}th, td {  border: 1px solid var(--control-border);  padding: .2em .6em;}button {  font-family: inherit;  color: var(--link);  background: var(--surface);  border: 1px solid var(--control-border);  border-radius: 5px;  padding: .5em 1em;  font-size: 15px;  cursor: pointer;}#about span {  display: inline-block;  width: 6.5em;  color: var(--muted);}.all-posts {  display: inline-block;  margin-top: 1em;  padding-block: .5em;  font-size: 15px;  font-weight: 500;}#disqus_thread {  margin-top: 1em;  border-top: 1px solid var(--border);}</style>
+</head>
 <body>
   <header>
     <nav>
@@ -36,7 +39,7 @@
   <main>
     <h1 id="about-erik">About Erik</h1>
 
-<p><img src="https://secure.gravatar.com/avatar/6b9d8c6ed22d20483bc846b8618aef13?s=140" alt="Me" /></p>
+<p><img src="https://secure.gravatar.com/avatar/6b9d8c6ed22d20483bc846b8618aef13?s=140" alt="Me" width="140" height="140" /></p>
 
 <div id="about">
 <p><span>Name:</span> Erik Dubbelboer</p>
@@ -45,6 +48,24 @@
 <p><span>LinkedIn:</span> <a href="https://www.linkedin.com/in/erikdubbelboer" target="_blank">linkedin.com/in/erikdubbelboer</a></p>
 <p><span>CrunchBase:</span> <a href="https://www.crunchbase.com/person/erik-dubbelboer" target="_blank">crunchbase.com/person/erik-dubbelboer</a></p>
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Erik Dubbelboer",
+    "url": "https://blog.dubbelboer.com/about.html",
+    "sameAs": [
+      "https://github.com/erikdubbelboer",
+      "https://www.linkedin.com/in/erikdubbelboer",
+      "https://www.crunchbase.com/person/erik-dubbelboer"
+    ]
+  }
+}
+</script>
+
 
   </main>
 

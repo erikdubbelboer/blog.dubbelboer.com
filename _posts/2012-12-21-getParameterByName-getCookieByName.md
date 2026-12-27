@@ -2,6 +2,7 @@
 published: true
 title: getParameterByName() and getCookieByName()
 layout: post
+description: Two small JavaScript functions for reading query parameters and cookies by name without a library.
 keywords: url parameter cookie parse javascript browser
 ---
 

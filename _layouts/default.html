@@ -4,7 +4,10 @@
 <meta charset=utf-8>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>{{ page.title | escape }} - Erik's Code</title>
+<title>{% if page.url == '/' %}Erik's Code – Programming, Performance and Game Development{% else %}{{ page.title | escape }} - Erik's Code{% endif %}</title>
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="alternate" type="application/atom+xml" title="Erik's Code" href="/atom.xml">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 {% if page.keywords %}
 <meta name=keywords content="{{ page.keywords }}">
 {% endif %}
@@ -15,19 +18,38 @@
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 {% if page.date %}
-<meta property="og:image" content="{{ page.url | replace: '.html', '.png' | prepend: '/images/og' | absolute_url }}">
+{% assign image = page.url | replace: '.html', '.png' | prepend: '/images/og' | absolute_url %}
+<meta property="og:image" content="{{ image }}">
 <meta property="og:image:alt" content="{{ page.title | escape }} - Erik's Code">
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "image": {{ image | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": "Erik Dubbelboer",
+    "url": {{ '/about.html' | absolute_url | jsonify }}
+  }
+}
+</script>
 {% else %}
 <meta property="og:image" content="{{ '/images/eriks-code.png' | absolute_url }}">
 <meta property="og:image:alt" content="Erik's Code">
 <meta property="og:type" content="website">
 {% endif %}
 <link rel="icon" href="/favicon.ico">
-<link href="/css/common.css" media="screen" rel="stylesheet" type="text/css">
-<link href="/css/pygments.css" media="screen" rel="stylesheet" type="text/css">
-</head>  
+{% capture styles %}
+{% include css/common.css %}
+{% if content contains 'class="highlight"' and content contains '<span class="' %}{% include css/pygments.css %}{% endif %}
+{% endcapture %}
+<style media="screen">{{ styles | strip_newlines }}</style>
+</head>
 <body>
   <header>
     <nav>

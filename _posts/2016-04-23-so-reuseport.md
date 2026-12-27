@@ -2,6 +2,7 @@
 published: true
 title: SO_REUSEPORT support
 layout: post
+description: A short C program to test whether your system supports SO_REUSEPORT for multiple processes listening on the same port.
 keywords: SO_REUSEPORT linux kernel tcp
 ---
 

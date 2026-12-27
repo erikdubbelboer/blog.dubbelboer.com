@@ -1,6 +1,7 @@
 ---
 title: The multipart/x-mixed-replace content type
 layout: post
+description: Testing multipart/x-mixed-replace in PHP, including how buffering and browser support affected the result.
 keywords: php http content-type multipart x-mixed-replace
 ---
 

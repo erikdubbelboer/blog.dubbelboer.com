@@ -2,6 +2,7 @@
 published: true
 title: Slice vs map for set in golang
 layout: post
+description: Go benchmarks comparing a slice and a map for membership tests as the number of items grows.
 keywords: golang slice array map set struct
 ---
 

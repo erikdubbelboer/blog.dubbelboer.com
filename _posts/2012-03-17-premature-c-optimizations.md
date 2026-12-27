@@ -1,6 +1,7 @@
 ---
 title: Premature C optimizations
 layout: post
+description: What changes in the generated assembly when you use GCC’s __builtin_expect to hint which branch is more likely?
 keywords: c gcc assembly branch prediction
 ---
 

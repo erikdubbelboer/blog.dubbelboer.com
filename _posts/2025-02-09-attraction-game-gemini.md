@@ -1,6 +1,7 @@
 ---
 title: Making a Small "Star Attraction" Game with Gemini 2.0 Flash
 layout: post
+description: Building a browser game with Gemini 2.0 Flash. Play the successive versions of Star Attraction and see the prompts behind each change.
 keywords: html5 canvas game llm gemini gemini-2.0-flash
 ---
 
@@ -11,20 +12,20 @@ I tried to do this purely by talking to the LLM. I didn't look at the code until
 Why Gemini 2.0 Flash? It's a state of the art model, with a big context window, and it's cheap. If I were to build a game building service, I would use this model.
 
 This is the game after 24 iterations:
-<iframe src="/star-attraction-game/24.html" width="920" height="518"></iframe>
+<div class="game"><iframe title="Star Attraction" src="/star-attraction-game/24.html" width="920" height="518"></iframe></div>
 
 ## Iteration 1
 
 Prompt:
 <p>
-<a href="/star-attraction-game/game.png" target="_blank"><img src="/star-attraction-game/game.png" width="200"></a>
+<a href="/star-attraction-game/game.png" target="_blank"><img src="/star-attraction-game/game.png" width="200" height="142" loading="lazy" alt="Star Attraction game reference"></a>
 </p>
 ```
 Look at this picture of a simple game. Can you rebuild something similar in html5/javascript/canvas/webgl? First describe the gameplay before you give me code. Fit all the code in a single index.html. The gameplay is that there is a line going from a certain point to the cursor of the player. When the player clicks it shoots a "star" or "bullet" from the start point towards the cursor. The velocity depends on how long the line was. The stars you see in the level all attract to the "star" towards them based on how big they are. The goal of the player is to shoot the "star" into one of the other small points that spawn on the level.
 ```
 Output:
 
-<iframe id="iframe-1" src="/star-attraction-game/1.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-1" loading="lazy" title="Star Attraction iteration 1" src="/star-attraction-game/1.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-1').src = '/star-attraction-game/1.html'" class="button">Reload</button></p>
 
 ## Iteration 2
@@ -35,7 +36,7 @@ The ball is moving much too fast, it goes out of the window in much less than a 
 ```
 Output:
 
-<iframe id="iframe-2" src="/star-attraction-game/2.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-2" loading="lazy" title="Star Attraction iteration 2" src="/star-attraction-game/2.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-2').src = '/star-attraction-game/2.html'" class="button">Reload</button></p>
 
 
@@ -47,7 +48,7 @@ It's still too fast, make it about 1/3 the speed. The gravity effect can also be
 ```
 Output:
 
-<iframe id="iframe-3" src="/star-attraction-game/3.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-3" loading="lazy" title="Star Attraction iteration 3" src="/star-attraction-game/3.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-3').src = '/star-attraction-game/3.html'" class="button">Reload</button></p>
 
 ## Iteration 4
@@ -58,7 +59,7 @@ When a ball hits a star it should disappear. Also randomize the spawn locations.
 ```
 Output:
 
-<iframe id="iframe-4" src="/star-attraction-game/4.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-4" loading="lazy" title="Star Attraction iteration 4" src="/star-attraction-game/4.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-4').src = '/star-attraction-game/4.html'" class="button">Reload</button></p>
 
 ## Iteration 5
@@ -69,7 +70,7 @@ Only the ball should disappear, not the star. Also randomize the player and "goa
 ```
 Output:
 
-<iframe id="iframe-5" src="/star-attraction-game/5.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-5" loading="lazy" title="Star Attraction iteration 5" src="/star-attraction-game/5.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-5').src = '/star-attraction-game/5.html'" class="button">Reload</button></p>
 
 ## Iteration 6
@@ -80,7 +81,7 @@ Make the attraction slightly less. Make sure the planets spawn a bit away from e
 ```
 Output:
 
-<iframe id="iframe-6" src="/star-attraction-game/6.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-6" loading="lazy" title="Star Attraction iteration 6" src="/star-attraction-game/6.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-6').src = '/star-attraction-game/6.html'" class="button">Reload</button></p>
 
 ## Iteration 7
@@ -114,7 +115,7 @@ Uncaught ReferenceError: mouseX is not defined
 ```
 Output:
 
-<iframe id="iframe-9" src="/star-attraction-game/9.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-9" loading="lazy" title="Star Attraction iteration 9" src="/star-attraction-game/9.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-9').src = '/star-attraction-game/9.html'" class="button">Reload</button></p>
 
 ## Iteration 10
@@ -125,7 +126,7 @@ Make the attraction slightly less. Spawn the suns a bit further away from the ce
 ```
 Output:
 
-<iframe id="iframe-10" src="/star-attraction-game/10.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-10" loading="lazy" title="Star Attraction iteration 10" src="/star-attraction-game/10.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-10').src = '/star-attraction-game/10.html'" class="button">Reload</button></p>
 
 ## Iteration 11
@@ -136,7 +137,7 @@ The target is impossible to hit. How about we spawn the target somewhere in the 
 ```
 Output:
 
-<iframe id="iframe-11" src="/star-attraction-game/11.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-11" loading="lazy" title="Star Attraction iteration 11" src="/star-attraction-game/11.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-11').src = '/star-attraction-game/11.html'" class="button">Reload</button></p>
 
 ## Iteration 12
@@ -147,7 +148,7 @@ Let me shoot more than 1 ball at once.
 ```
 Output:
 
-<iframe id="iframe-12" src="/star-attraction-game/12.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-12" loading="lazy" title="Star Attraction iteration 12" src="/star-attraction-game/12.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-12').src = '/star-attraction-game/12.html'" class="button">Reload</button></p>
 
 ## Iteration 13
@@ -158,7 +159,7 @@ Don't hide the line to my cursor
 ```
 Output:
 
-<iframe id="iframe-13" src="/star-attraction-game/13.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-13" loading="lazy" title="Star Attraction iteration 13" src="/star-attraction-game/13.html" width="920" height="518"></iframe></div>
 
 
 ## Iteration 14
@@ -169,7 +170,7 @@ Keep score of how many times I have hit a target. Add a maximum of 10 balls I ca
 ```
 Output:
 
-<iframe id="iframe-14" src="/star-attraction-game/14.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-14" loading="lazy" title="Star Attraction iteration 14" src="/star-attraction-game/14.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-14').src = '/star-attraction-game/14.html'" class="button">Reload</button></p>
 
 ## Iteration 15
@@ -180,7 +181,7 @@ Show how many balls I have left
 ```
 Output:
 
-<iframe id="iframe-15" src="/star-attraction-game/15.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-15" loading="lazy" title="Star Attraction iteration 15" src="/star-attraction-game/15.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-15').src = '/star-attraction-game/15.html'" class="button">Reload</button></p>
 
 ## Iteration 16
@@ -194,7 +195,7 @@ And if possible can you add a slight "glow" to the suns?
 ```
 Output:
 
-<iframe id="iframe-16" src="/star-attraction-game/16.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-16" loading="lazy" title="Star Attraction iteration 16" src="/star-attraction-game/16.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-16').src = '/star-attraction-game/16.html'" class="button">Reload</button></p>
 
 ## Iteration 17
@@ -205,7 +206,7 @@ Clicking does nothing now, it doesn't spawn a projectile
 ```
 Output:
 
-<iframe id="iframe-17" src="/star-attraction-game/17.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-17" loading="lazy" title="Star Attraction iteration 17" src="/star-attraction-game/17.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-17').src = '/star-attraction-game/17.html'" class="button">Reload</button></p>
 
 ## Iteration 18
@@ -216,7 +217,7 @@ It's still not spawning anything, or it's invisible, or too fast to see maybe?
 ```
 Output:
 
-<iframe id="iframe-18" src="/star-attraction-game/18.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-18" loading="lazy" title="Star Attraction iteration 18" src="/star-attraction-game/18.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-18').src = '/star-attraction-game/18.html'" class="button">Reload</button></p>
 
 ## Iteration 19
@@ -248,7 +249,7 @@ index.html:233 Projectile created {
 ```
 Output:
 
-<iframe id="iframe-19" src="/star-attraction-game/19.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-19" loading="lazy" title="Star Attraction iteration 19" src="/star-attraction-game/19.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-19').src = '/star-attraction-game/19.html'" class="button">Reload</button></p>
 
 **Note:** This was the only time Gemini didn't output the full result, it only gave a `canvas.addEventListener('mousedown', ... )` replacement I had to manually apply.
@@ -261,7 +262,7 @@ Now it works, but can you put a limit on the velocity cause it can go too fast n
 ```
 Output:
 
-<iframe id="iframe-20" src="/star-attraction-game/20.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-20" loading="lazy" title="Star Attraction iteration 20" src="/star-attraction-game/20.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-20').src = '/star-attraction-game/20.html'" class="button">Reload</button></p>
 
 ## Iteration 21
@@ -273,7 +274,7 @@ Sometimes the game completely flips out and keeps respawning the level over and 
 ```
 Output:
 
-<iframe id="iframe-21" src="/star-attraction-game/21.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-21" loading="lazy" title="Star Attraction iteration 21" src="/star-attraction-game/21.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-21').src = '/star-attraction-game/21.html'" class="button">Reload</button></p>
 
 ## Iteration 22
@@ -284,7 +285,7 @@ Reduce the max velocity further by about a half. The endless respawning is still
 ```
 Output:
 
-<iframe id="iframe-22" src="/star-attraction-game/22.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-22" loading="lazy" title="Star Attraction iteration 22" src="/star-attraction-game/22.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-22').src = '/star-attraction-game/22.html'" class="button">Reload</button></p>
 
 ## Iteration 23
@@ -297,7 +298,7 @@ The respawning over and over seems to happen when the amount of shots I have lef
 ```
 Output:
 
-<iframe id="iframe-23" src="/star-attraction-game/23.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-23" loading="lazy" title="Star Attraction iteration 23" src="/star-attraction-game/23.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-23').src = '/star-attraction-game/23.html'" class="button">Reload</button></p>
 
 ## Iteration 24
@@ -308,7 +309,7 @@ Add mobile support including mobile Safari. Pressing the screen should show the 
 ```
 Output:
 
-<iframe id="iframe-24" src="/star-attraction-game/24.html" width="920" height="518"></iframe>
+<div class="game"><iframe id="iframe-24" loading="lazy" title="Star Attraction iteration 24" src="/star-attraction-game/24.html" width="920" height="518"></iframe></div>
 <p style="margin-top: 1px"><button onclick="document.getElementById('iframe-24').src = '/star-attraction-game/24.html'" class="button">Reload</button></p>
 
 ## Final Thoughts

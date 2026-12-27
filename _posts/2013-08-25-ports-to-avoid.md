@@ -2,6 +2,7 @@
 published: true
 title: Ports to avoid
 layout: post
+description: Which ports does Chrome block? A list to check when choosing a port for a local web server.
 keywords: port http chrome
 ---
 

@@ -218,7 +218,7 @@ img, video {
   height: auto;
 }
 
-.resizeimg, iframe[src^="/star-attraction-game/"] {
+.resizeimg {
   display: block;
   width: 100%;
 }
@@ -227,9 +227,17 @@ iframe {
   border: 0;
 }
 
-iframe[src^="/star-attraction-game/"] {
-  aspect-ratio: 16 / 9;
-  height: auto;
+/* Keep game coordinates at the original size even on narrow screens. */
+.game {
+  aspect-ratio: 920 / 518;
+  overflow: hidden;
+}
+
+.game iframe {
+  display: block;
+  max-width: none;
+  transform-origin: top left;
+  transform: scale(var(--game-scale, 1));
 }
 
 figure {

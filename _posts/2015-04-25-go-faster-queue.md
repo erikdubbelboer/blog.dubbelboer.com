@@ -1,6 +1,7 @@
 ---
 title: Faster queues in Go
 layout: post
+description: Measuring the cost of adding and removing items from a Go queue backed by a slice or a ring buffer.
 keywords: golang go queue slice memory ring buffer
 ---
 

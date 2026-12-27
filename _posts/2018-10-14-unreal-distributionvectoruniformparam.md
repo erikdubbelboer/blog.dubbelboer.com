@@ -1,6 +1,7 @@
 ---
 title: UE4 DistributionVectorUniformParam Particle Distribution
 layout: post
+description: A custom UE4 particle distribution that varies weapon effects based on parameters such as range and splash radius.
 keywords: unreal engine ue4 distribution vector particle uniform param
 ---
 
@@ -8,7 +9,7 @@ While creating weapon effects for our game I needed quite dynamic particle effec
 Using Distribution Vector Param and dynamically setting the range of the particle effects works for some cases but doesn't work if you have multiple particles that need to have random values.
 To fix this I created the missing Distribution Vector Uniform Param.
 
-![Example parameters](/images/2018-10-14-example-distribution.png)
+![Example parameters](/images/2018-10-14-example-distribution.png){:width="817" height="380"}
 
 [DistributionVectorUniformParam.h](https://gist.github.com/erikdubbelboer/cd674cd29399bc9bddb9c9c8a6bd7886#file-distributionvectoruniformparam-h)
 {% highlight cpp %}

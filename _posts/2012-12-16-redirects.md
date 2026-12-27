@@ -2,6 +2,7 @@
 published: true
 title: How many redirects do browsers follow (updated 2015-04-07)
 layout: post
+description: How many consecutive HTTP 302 redirects will a browser follow? Test results across browsers and versions.
 keywords: 302 redirects browsers ie firefox chrome opera safari
 ---
 

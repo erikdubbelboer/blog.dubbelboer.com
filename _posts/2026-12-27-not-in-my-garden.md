@@ -1,6 +1,7 @@
 ---
 title: Making a 3D tower defense game with Codex and Claude
 layout: post
+description: How I built a 3D tower defense game with Codex and Claude and used playtest recordings to improve the first minute of gameplay.
 keywords: tower defense game codex claude ai llm gamedev game development playtesting typescript webgl
 ---
 
@@ -10,7 +11,7 @@ This time I wanted to see how far I could get making a bigger game from scratch 
 
 The result so far is [Not in my garden!](https://dubbelboer.com/not-in-my-garden/), a 3D browser tower defense game where you can still [change the maze](https://dubbelboer.com/not-in-my-garden/maze/) while the robots are walking through it.
 
-<video class="resizeimg" controls playsinline preload="none" poster="/images/not-in-my-garden.webp">
+<video width="1280" height="720" class="resizeimg" controls playsinline preload="none" poster="/images/not-in-my-garden.webp">
   <source src="/videos/not-in-my-garden.mp4" type="video/mp4">
 </video>
 
@@ -22,7 +23,7 @@ I had Claude change the start of the game and asked Codex to check the changes. 
 
 Codex also noticed a player in the [Poki Playtest videos](https://developers.poki.com/guide/playtesting) who spent 16 seconds trying to plant something and then gave up. To fix this we added hints that show where to plant.
 
-[![Poki for Developers dashboard showing average playtime across seven Player Fit tests](/images/not-in-my-garden-player-fit.png){:class="resizeimg"}](/images/not-in-my-garden-player-fit.png)
+[![Poki for Developers dashboard showing average playtime across seven Player Fit tests](/images/not-in-my-garden-player-fit.png){:class="resizeimg" width="1938" height="1258" loading="lazy"}](/images/not-in-my-garden-player-fit.png)
 
 As you can see the average playtime went from 3m 36s to 6m 59s. The test at the top was still running when I took the screenshot. We changed quite some things in between so I can't really say how much that 1 XP helped :)
 

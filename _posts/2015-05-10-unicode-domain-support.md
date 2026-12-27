@@ -2,6 +2,7 @@
 published: true
 title: Unicode domain support in browsers
 layout: post
+description: When do browsers use Unicode or Punycode in the address bar, JavaScript and HTTP referrers? A comparison from 2015.
 keywords: firefox chrome ie safari dom referrer Unicode Punycode
 ---
 

@@ -2,6 +2,7 @@
 published: true
 title: Cross datacenter UDP reliability
 layout: post
+description: Measuring UDP packet loss between data centers and looking at when packets went missing in groups.
 keywords: UDP datacenter linux go golang
 ---
 

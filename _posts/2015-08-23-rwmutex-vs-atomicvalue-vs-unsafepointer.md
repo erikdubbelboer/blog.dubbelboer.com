@@ -2,6 +2,7 @@
 published: true
 title: sync.RWMutex vs atomic.Value vs unsafe.Pointer
 layout: post
+description: Benchmarking three ways to share read-only data between goroutines using sync.RWMutex, atomic.Value and unsafe.Pointer.
 keywords: golang go sync RWMutex atomic Value unsafe Pointer
 ---
 

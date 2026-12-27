@@ -1,6 +1,7 @@
 ---
 title: Marshal map[int]int in Golang
 layout: post
+description: A workaround for encoding Go maps with integer keys as JSON in versions of Go that required string keys.
 keywords: golang go map json marshal
 ---
 

@@ -3,7 +3,7 @@
   <title>Erik's Code</title>
   <link href="https://blog.dubbelboer.com/atom.xml" rel="self" />
   <link href="https://blog.dubbelboer.com/" />
-  <updated>2026-12-27T02:49:23+00:00</updated>
+  <updated>2026-12-27T15:26:39+00:00</updated>
   <id>https://blog.dubbelboer.com/</id>
   <author>
     <name>Erik Dubbelboer</name>
@@ -22,7 +22,7 @@
 
 &lt;p&gt;The result so far is &lt;a href=&quot;https://dubbelboer.com/not-in-my-garden/&quot;&gt;Not in my garden!&lt;/a&gt;, a 3D browser tower defense game where you can still &lt;a href=&quot;https://dubbelboer.com/not-in-my-garden/maze/&quot;&gt;change the maze&lt;/a&gt; while the robots are walking through it.&lt;/p&gt;
 
-&lt;video class=&quot;resizeimg&quot; controls=&quot;&quot; playsinline=&quot;&quot; preload=&quot;none&quot; poster=&quot;/images/not-in-my-garden.webp&quot;&gt;
+&lt;video width=&quot;1280&quot; height=&quot;720&quot; class=&quot;resizeimg&quot; controls=&quot;&quot; playsinline=&quot;&quot; preload=&quot;none&quot; poster=&quot;/images/not-in-my-garden.webp&quot;&gt;
   &lt;source src=&quot;/videos/not-in-my-garden.mp4&quot; type=&quot;video/mp4&quot; /&gt;
 &lt;/video&gt;
 
@@ -34,7 +34,7 @@
 
 &lt;p&gt;Codex also noticed a player in the &lt;a href=&quot;https://developers.poki.com/guide/playtesting&quot;&gt;Poki Playtest videos&lt;/a&gt; who spent 16 seconds trying to plant something and then gave up. To fix this we added hints that show where to plant.&lt;/p&gt;
 
-&lt;p&gt;&lt;a href=&quot;/images/not-in-my-garden-player-fit.png&quot;&gt;&lt;img src=&quot;/images/not-in-my-garden-player-fit.png&quot; alt=&quot;Poki for Developers dashboard showing average playtime across seven Player Fit tests&quot; class=&quot;resizeimg&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/not-in-my-garden-player-fit.png&quot;&gt;&lt;img src=&quot;/images/not-in-my-garden-player-fit.png&quot; alt=&quot;Poki for Developers dashboard showing average playtime across seven Player Fit tests&quot; class=&quot;resizeimg&quot; width=&quot;1938&quot; height=&quot;1258&quot; loading=&quot;lazy&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;As you can see the average playtime went from 3m 36s to 6m 59s. The test at the top was still running when I took the screenshot. We changed quite some things in between so I can’t really say how much that 1 XP helped :)&lt;/p&gt;
 
@@ -64,19 +64,19 @@
 &lt;p&gt;Why Gemini 2.0 Flash? It’s a state of the art model, with a big context window, and it’s cheap. If I were to build a game building service, I would use this model.&lt;/p&gt;
 
 &lt;p&gt;This is the game after 24 iterations:&lt;/p&gt;
-&lt;iframe src=&quot;/star-attraction-game/24.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe title=&quot;Star Attraction&quot; src=&quot;/star-attraction-game/24.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 
 &lt;h2 id=&quot;iteration-1&quot;&gt;Iteration 1&lt;/h2&gt;
 
 &lt;p&gt;Prompt:&lt;/p&gt;
 &lt;p&gt;
-&lt;a href=&quot;/star-attraction-game/game.png&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;/star-attraction-game/game.png&quot; width=&quot;200&quot; /&gt;&lt;/a&gt;
+&lt;a href=&quot;/star-attraction-game/game.png&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;/star-attraction-game/game.png&quot; width=&quot;200&quot; height=&quot;142&quot; loading=&quot;lazy&quot; alt=&quot;Star Attraction game reference&quot; /&gt;&lt;/a&gt;
 &lt;/p&gt;
 &lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;Look at this picture of a simple game. Can you rebuild something similar in html5/javascript/canvas/webgl? First describe the gameplay before you give me code. Fit all the code in a single index.html. The gameplay is that there is a line going from a certain point to the cursor of the player. When the player clicks it shoots a &quot;star&quot; or &quot;bullet&quot; from the start point towards the cursor. The velocity depends on how long the line was. The stars you see in the level all attract to the &quot;star&quot; towards them based on how big they are. The goal of the player is to shoot the &quot;star&quot; into one of the other small points that spawn on the level.
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-1&quot; src=&quot;/star-attraction-game/1.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-1&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 1&quot; src=&quot;/star-attraction-game/1.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-1&apos;).src = &apos;/star-attraction-game/1.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-2&quot;&gt;Iteration 2&lt;/h2&gt;
@@ -86,7 +86,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-2&quot; src=&quot;/star-attraction-game/2.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-2&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 2&quot; src=&quot;/star-attraction-game/2.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-2&apos;).src = &apos;/star-attraction-game/2.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-3&quot;&gt;Iteration 3&lt;/h2&gt;
@@ -96,7 +96,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-3&quot; src=&quot;/star-attraction-game/3.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-3&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 3&quot; src=&quot;/star-attraction-game/3.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-3&apos;).src = &apos;/star-attraction-game/3.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-4&quot;&gt;Iteration 4&lt;/h2&gt;
@@ -106,7 +106,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-4&quot; src=&quot;/star-attraction-game/4.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-4&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 4&quot; src=&quot;/star-attraction-game/4.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-4&apos;).src = &apos;/star-attraction-game/4.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-5&quot;&gt;Iteration 5&lt;/h2&gt;
@@ -116,7 +116,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-5&quot; src=&quot;/star-attraction-game/5.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-5&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 5&quot; src=&quot;/star-attraction-game/5.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-5&apos;).src = &apos;/star-attraction-game/5.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-6&quot;&gt;Iteration 6&lt;/h2&gt;
@@ -126,7 +126,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-6&quot; src=&quot;/star-attraction-game/6.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-6&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 6&quot; src=&quot;/star-attraction-game/6.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-6&apos;).src = &apos;/star-attraction-game/6.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-7&quot;&gt;Iteration 7&lt;/h2&gt;
@@ -157,7 +157,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-9&quot; src=&quot;/star-attraction-game/9.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-9&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 9&quot; src=&quot;/star-attraction-game/9.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-9&apos;).src = &apos;/star-attraction-game/9.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-10&quot;&gt;Iteration 10&lt;/h2&gt;
@@ -167,7 +167,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-10&quot; src=&quot;/star-attraction-game/10.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-10&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 10&quot; src=&quot;/star-attraction-game/10.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-10&apos;).src = &apos;/star-attraction-game/10.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-11&quot;&gt;Iteration 11&lt;/h2&gt;
@@ -177,7 +177,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-11&quot; src=&quot;/star-attraction-game/11.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-11&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 11&quot; src=&quot;/star-attraction-game/11.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-11&apos;).src = &apos;/star-attraction-game/11.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-12&quot;&gt;Iteration 12&lt;/h2&gt;
@@ -187,7 +187,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-12&quot; src=&quot;/star-attraction-game/12.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-12&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 12&quot; src=&quot;/star-attraction-game/12.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-12&apos;).src = &apos;/star-attraction-game/12.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-13&quot;&gt;Iteration 13&lt;/h2&gt;
@@ -197,7 +197,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-13&quot; src=&quot;/star-attraction-game/13.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-13&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 13&quot; src=&quot;/star-attraction-game/13.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 
 &lt;h2 id=&quot;iteration-14&quot;&gt;Iteration 14&lt;/h2&gt;
 
@@ -206,7 +206,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-14&quot; src=&quot;/star-attraction-game/14.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-14&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 14&quot; src=&quot;/star-attraction-game/14.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-14&apos;).src = &apos;/star-attraction-game/14.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-15&quot;&gt;Iteration 15&lt;/h2&gt;
@@ -216,7 +216,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-15&quot; src=&quot;/star-attraction-game/15.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-15&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 15&quot; src=&quot;/star-attraction-game/15.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-15&apos;).src = &apos;/star-attraction-game/15.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-16&quot;&gt;Iteration 16&lt;/h2&gt;
@@ -229,7 +229,7 @@ And if possible can you add a slight &quot;glow&quot; to the suns?
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-16&quot; src=&quot;/star-attraction-game/16.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-16&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 16&quot; src=&quot;/star-attraction-game/16.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-16&apos;).src = &apos;/star-attraction-game/16.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-17&quot;&gt;Iteration 17&lt;/h2&gt;
@@ -239,7 +239,7 @@ And if possible can you add a slight &quot;glow&quot; to the suns?
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-17&quot; src=&quot;/star-attraction-game/17.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-17&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 17&quot; src=&quot;/star-attraction-game/17.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-17&apos;).src = &apos;/star-attraction-game/17.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-18&quot;&gt;Iteration 18&lt;/h2&gt;
@@ -249,7 +249,7 @@ And if possible can you add a slight &quot;glow&quot; to the suns?
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-18&quot; src=&quot;/star-attraction-game/18.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-18&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 18&quot; src=&quot;/star-attraction-game/18.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-18&apos;).src = &apos;/star-attraction-game/18.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-19&quot;&gt;Iteration 19&lt;/h2&gt;
@@ -280,7 +280,7 @@ index.html:233 Projectile created {
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-19&quot; src=&quot;/star-attraction-game/19.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-19&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 19&quot; src=&quot;/star-attraction-game/19.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-19&apos;).src = &apos;/star-attraction-game/19.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; This was the only time Gemini didn’t output the full result, it only gave a &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;canvas.addEventListener(&apos;mousedown&apos;, ... )&lt;/code&gt; replacement I had to manually apply.&lt;/p&gt;
@@ -292,7 +292,7 @@ index.html:233 Projectile created {
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-20&quot; src=&quot;/star-attraction-game/20.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-20&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 20&quot; src=&quot;/star-attraction-game/20.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-20&apos;).src = &apos;/star-attraction-game/20.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-21&quot;&gt;Iteration 21&lt;/h2&gt;
@@ -303,7 +303,7 @@ Sometimes the game completely flips out and keeps respawning the level over and 
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-21&quot; src=&quot;/star-attraction-game/21.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-21&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 21&quot; src=&quot;/star-attraction-game/21.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-21&apos;).src = &apos;/star-attraction-game/21.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-22&quot;&gt;Iteration 22&lt;/h2&gt;
@@ -313,7 +313,7 @@ Sometimes the game completely flips out and keeps respawning the level over and 
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-22&quot; src=&quot;/star-attraction-game/22.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-22&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 22&quot; src=&quot;/star-attraction-game/22.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-22&apos;).src = &apos;/star-attraction-game/22.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-23&quot;&gt;Iteration 23&lt;/h2&gt;
@@ -325,7 +325,7 @@ The respawning over and over seems to happen when the amount of shots I have lef
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-23&quot; src=&quot;/star-attraction-game/23.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-23&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 23&quot; src=&quot;/star-attraction-game/23.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-23&apos;).src = &apos;/star-attraction-game/23.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;iteration-24&quot;&gt;Iteration 24&lt;/h2&gt;
@@ -335,7 +335,7 @@ The respawning over and over seems to happen when the amount of shots I have lef
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;p&gt;Output:&lt;/p&gt;
 
-&lt;iframe id=&quot;iframe-24&quot; src=&quot;/star-attraction-game/24.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;
+&lt;div class=&quot;game&quot;&gt;&lt;iframe id=&quot;iframe-24&quot; loading=&quot;lazy&quot; title=&quot;Star Attraction iteration 24&quot; src=&quot;/star-attraction-game/24.html&quot; width=&quot;920&quot; height=&quot;518&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;
 &lt;p style=&quot;margin-top: 1px&quot;&gt;&lt;button onclick=&quot;document.getElementById(&apos;iframe-24&apos;).src = &apos;/star-attraction-game/24.html&apos;&quot; class=&quot;button&quot;&gt;Reload&lt;/button&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;final-thoughts&quot;&gt;Final Thoughts&lt;/h2&gt;
@@ -355,19 +355,19 @@ The respawning over and over seems to happen when the amount of shots I have lef
     <id>https://blog.dubbelboer.com/2018/10/15/unreal-simple-beam-material</id>
     <content type="html">&lt;p&gt;As a programmer working on an Unreal game I sometimes need simple textures to design effects. Seeing as I’m really bad with photoshop and other image editing software I always prefer to generate the textures programatically. In the following screenshot you can see a simple material that generates a beam texture. You can make the beam wider or narrower by playing with the exponent in the Power function. You can turn the bean by 90 degrees by using the R instead of the G component of the BreakOut node.&lt;/p&gt;
 
-&lt;p&gt;&lt;a href=&quot;/images/2018-10-15-beam-material.png&quot;&gt;&lt;img src=&quot;/images/2018-10-15-beam-material.png&quot; alt=&quot;Simple Beam Material&quot; class=&quot;resizeimg&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/2018-10-15-beam-material.png&quot;&gt;&lt;img src=&quot;/images/2018-10-15-beam-material.png&quot; alt=&quot;Simple Beam Material&quot; class=&quot;resizeimg&quot; width=&quot;1966&quot; height=&quot;894&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;Another example is a simple translucent sphere material where again we use the texture coordinates to build the look of the material.&lt;/p&gt;
 
-&lt;p&gt;&lt;a href=&quot;/images/2018-10-15-sphere-material.png&quot;&gt;&lt;img src=&quot;/images/2018-10-15-sphere-material.png&quot; alt=&quot;Simple Translucent Sphere Material&quot; class=&quot;resizeimg&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/2018-10-15-sphere-material.png&quot;&gt;&lt;img src=&quot;/images/2018-10-15-sphere-material.png&quot; alt=&quot;Simple Translucent Sphere Material&quot; class=&quot;resizeimg&quot; width=&quot;2572&quot; height=&quot;1034&quot; loading=&quot;lazy&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;Or pulsating rings using the Sin of a Time node.&lt;/p&gt;
 
-&lt;p&gt;&lt;a href=&quot;/images/2018-10-15-pulsating-rings-material.png&quot;&gt;&lt;img src=&quot;/images/2018-10-15-pulsating-rings-material.png&quot; alt=&quot;Pulsating Rings Material&quot; class=&quot;resizeimg&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/2018-10-15-pulsating-rings-material.png&quot;&gt;&lt;img src=&quot;/images/2018-10-15-pulsating-rings-material.png&quot; alt=&quot;Pulsating Rings Material&quot; class=&quot;resizeimg&quot; width=&quot;2634&quot; height=&quot;764&quot; loading=&quot;lazy&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;Or rotating ring segments using a combination of the techniques above.&lt;/p&gt;
 
-&lt;p&gt;&lt;a href=&quot;/images/2018-10-15-rotating-ring-segments-material.png&quot;&gt;&lt;img src=&quot;/images/2018-10-15-rotating-ring-segments-material.png&quot; alt=&quot;Rotating Ring Segments Material&quot; class=&quot;resizeimg&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/2018-10-15-rotating-ring-segments-material.png&quot;&gt;&lt;img src=&quot;/images/2018-10-15-rotating-ring-segments-material.png&quot; alt=&quot;Rotating Ring Segments Material&quot; class=&quot;resizeimg&quot; width=&quot;2850&quot; height=&quot;1532&quot; loading=&quot;lazy&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 
 </content>
   </entry>
@@ -381,7 +381,7 @@ The respawning over and over seems to happen when the amount of shots I have lef
 Using Distribution Vector Param and dynamically setting the range of the particle effects works for some cases but doesn’t work if you have multiple particles that need to have random values.
 To fix this I created the missing Distribution Vector Uniform Param.&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/2018-10-14-example-distribution.png&quot; alt=&quot;Example parameters&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/2018-10-14-example-distribution.png&quot; alt=&quot;Example parameters&quot; width=&quot;817&quot; height=&quot;380&quot; /&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&quot;https://gist.github.com/erikdubbelboer/cd674cd29399bc9bddb9c9c8a6bd7886#file-distributionvectoruniformparam-h&quot;&gt;DistributionVectorUniformParam.h&lt;/a&gt;&lt;/p&gt;
 
@@ -797,7 +797,7 @@ It is also very useful for graceful upgrades of high availability processes.&lt;
     <id>https://blog.dubbelboer.com/2015/11/08/kl-time-lapse</id>
     <content type="html">&lt;p&gt;Just a nice &lt;a href=&quot;https://en.wikipedia.org/wiki/Time_Lapse_%28film%29&quot; target=&quot;_blank&quot;&gt;time lapse&lt;/a&gt; of the view from my condo in &lt;a href=&quot;https://en.wikipedia.org/wiki/Kuala_Lumpur&quot; target=&quot;_blank&quot;&gt;Kuala Lumpur&lt;/a&gt;.&lt;/p&gt;
 
-&lt;video width=&quot;920&quot; controls=&quot;&quot;&gt;
+&lt;video width=&quot;920&quot; height=&quot;518&quot; controls=&quot;&quot; preload=&quot;none&quot;&gt;
   &lt;source src=&quot;/videos/kltimelapse.mp4&quot; type=&quot;video/mp4&quot; /&gt;
 &lt;/video&gt;
 
@@ -1820,35 +1820,35 @@ There are some posts about this but I couldn’t find a source which was up to d
     <content type="html">&lt;p&gt;For my work I needed to blur parts of an image. PHP has several methods to do this which all yield different results. This post shows the output of most of these methods.&lt;/p&gt;
 
 &lt;h2 id=&quot;normal-image&quot;&gt;Normal image&lt;/h2&gt;
-&lt;p&gt;&lt;img src=&quot;/images/blur/normal.png&quot; alt=&quot;normal&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/blur/normal.png&quot; alt=&quot;normal&quot; width=&quot;800&quot; height=&quot;600&quot; /&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;gaussian-filter&quot;&gt;Gaussian filter&lt;/h2&gt;
-&lt;p&gt;&lt;img src=&quot;/images/blur/gaussian.png&quot; alt=&quot;gaussian&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/blur/gaussian.png&quot; alt=&quot;gaussian&quot; width=&quot;800&quot; height=&quot;600&quot; loading=&quot;lazy&quot; /&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;gaussian-filter-times-20&quot;&gt;Gaussian filter times 20&lt;/h2&gt;
 &lt;p&gt;This time I applied the gaussian filter 20 times in a row. This can be quite slow.&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/blur/gaussian20.png&quot; alt=&quot;gaussian20&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/blur/gaussian20.png&quot; alt=&quot;gaussian20&quot; width=&quot;800&quot; height=&quot;600&quot; loading=&quot;lazy&quot; /&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;smooth-0&quot;&gt;Smooth 0&lt;/h2&gt;
 &lt;p&gt;The &lt;a href=&quot;http://php.net/imagefilter&quot;&gt;IMG_FILTER_SMOOTH&lt;/a&gt; filter with a smoothness level of 0.&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/blur/smooth0.png&quot; alt=&quot;smooth0&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/blur/smooth0.png&quot; alt=&quot;smooth0&quot; width=&quot;800&quot; height=&quot;600&quot; loading=&quot;lazy&quot; /&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;smooth--2&quot;&gt;Smooth -2&lt;/h2&gt;
 &lt;p&gt;The &lt;a href=&quot;http://php.net/imagefilter&quot;&gt;IMG_FILTER_SMOOTH&lt;/a&gt; filter with a smoothness level of -2.&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/blur/smooth-2.png&quot; alt=&quot;smooth-2&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/blur/smooth-2.png&quot; alt=&quot;smooth-2&quot; width=&quot;800&quot; height=&quot;600&quot; loading=&quot;lazy&quot; /&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;custom-horizontal&quot;&gt;Custom horizontal&lt;/h2&gt;
 &lt;p&gt;Using the &lt;a href=&quot;http://php.net/imageconvolution&quot;&gt;imageconvolution()&lt;/a&gt; function you can specify a custom convolution matrix. This allows you to do your own blurring. For example only in the horizontal direction.&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/blur/custom-horizontal.png&quot; alt=&quot;custom-horizontal&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/blur/custom-horizontal.png&quot; alt=&quot;custom-horizontal&quot; width=&quot;800&quot; height=&quot;600&quot; loading=&quot;lazy&quot; /&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;gaussian-and-smooth-combined&quot;&gt;Gaussian and smooth combined&lt;/h2&gt;
 &lt;p&gt;You can also combine some filters. This example combines the gaussian filter with a smoothness filter of level -4. This blurs a lot while still being fast.&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/blur/gaussian-smooth-4-gaussian.png&quot; alt=&quot;gaussian-smooth-4-gaussian&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/blur/gaussian-smooth-4-gaussian.png&quot; alt=&quot;gaussian-smooth-4-gaussian&quot; width=&quot;800&quot; height=&quot;600&quot; loading=&quot;lazy&quot; /&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;the-code&quot;&gt;The code&lt;/h2&gt;
 
@@ -1965,15 +1965,15 @@ The size of your cache and the size of your keys.&lt;/p&gt;
 
 &lt;p&gt;In the following graph you can see that the time it takes the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;std::map&lt;/code&gt; version to access a key increases logarithmically with the size of your cache, while the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;std::unordered_map&lt;/code&gt; version is constant. For this graph I used integers as keys.&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/lru-cache-int-cache.png&quot; alt=&quot;String value size&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/lru-cache-int-cache.png&quot; alt=&quot;String value size&quot; width=&quot;640&quot; height=&quot;480&quot; loading=&quot;lazy&quot; /&gt;&lt;/p&gt;
 
 &lt;p&gt;For next graph I took 1024 character long strings as keys. This shows that if you have a small cache size but big keys an &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;std::map&lt;/code&gt; will probably be faster.&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/lru-cache-string-cache.png&quot; alt=&quot;String cache size&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/lru-cache-string-cache.png&quot; alt=&quot;String cache size&quot; width=&quot;640&quot; height=&quot;480&quot; loading=&quot;lazy&quot; /&gt;&lt;/p&gt;
 
 &lt;p&gt;The last graph uses a fixed cache size of 1024 entries but plots the access time vs the key size. In this graph you see that at some point the time it takes the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;std::unordered_map&lt;/code&gt; to calculate the hash is much slower than the binary search &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;std::map&lt;/code&gt; performs.&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/lru-cache-string-keys.png&quot; alt=&quot;String key size&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/lru-cache-string-keys.png&quot; alt=&quot;String key size&quot; width=&quot;640&quot; height=&quot;480&quot; loading=&quot;lazy&quot; /&gt;&lt;/p&gt;
 
 &lt;p&gt;When choosing a container for your own program the best solution would be to run the benchmark yourself, with real data, and plot the result to pick the best one.
 The source for the benchmark can be found here, &lt;a href=&quot;https://github.com/ErikDubbelboer/erik-misc-code/blob/master/lrucache/speed.cpp&quot;&gt;speed.cpp&lt;/a&gt;, together with a &lt;a href=&quot;http://www.gnuplot.info/&quot;&gt;gnuplot&lt;/a&gt; script, &lt;a href=&quot;https://github.com/ErikDubbelboer/erik-misc-code/blob/master/lrucache/speed.plot&quot;&gt;speed.plot&lt;/a&gt;, to plot the result.&lt;/p&gt;

@@ -1,6 +1,7 @@
 ---
 title: AJAX file upload problem
 layout: post
+description: Why a 20 KB AJAX upload hit PHP’s max_input_vars limit and how changing the request content type fixed it.
 keywords: ajax javascript php
 ---
 
