@@ -1,3 +1,5 @@
+url: https://blog.dubbelboer.com
 safe:        true
 exclude:     ['Makefile']
 highlighter: rouge
+keep_files: [images/og]

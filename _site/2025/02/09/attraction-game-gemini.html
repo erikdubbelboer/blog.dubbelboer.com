@@ -2,36 +2,44 @@
 <html lang="en">
 <head>
 <meta charset=utf-8>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Making a Small "Star Attraction" Game with Gemini 2.0 Flash - Erik's Code</title>
+<title>Making a Small &quot;Star Attraction&quot; Game with Gemini 2.0 Flash - Erik's Code</title>
 
 <meta name=keywords content="html5 canvas game llm gemini gemini-2.0-flash">
 
 
+<meta name="description" content="This is an experiment to recreate the basics of Sokpop’s n-body game, in HTML5 canvas using, the new Gemini 2.0 Flash. The game is a simple physics-based game where you shoot a ...">
+<meta property="og:site_name" content="Erik's Code">
+<meta property="og:title" content="Making a Small &quot;Star Attraction&quot; Game with Gemini 2.0 Flash">
+<meta property="og:description" content="This is an experiment to recreate the basics of Sokpop’s n-body game, in HTML5 canvas using, the new Gemini 2.0 Flash. The game is a simple physics-based game where you shoot a ...">
+<meta property="og:url" content="https://blog.dubbelboer.com/2025/02/09/attraction-game-gemini.html">
+
+<meta property="og:image" content="https://blog.dubbelboer.com/images/og/2025/02/09/attraction-game-gemini.png">
+<meta property="og:image:alt" content="Making a Small &quot;Star Attraction&quot; Game with Gemini 2.0 Flash - Erik's Code">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2025-02-09T00:00:00+00:00">
+
+<link rel="icon" href="/favicon.ico">
 <link href="/css/common.css" media="screen" rel="stylesheet" type="text/css">
 <link href="/css/pygments.css" media="screen" rel="stylesheet" type="text/css">
 </head>  
 <body>
-  <div id="main">
-    <div id="header-wrapper">
-      <div id="header" class="basic" >
-        <div class="site">
-          <a class="logo" href="/"><h2>Erik's Code</h2></a>
-          <div class="topsearch">
-            <ul class="nav logged_out">
-              <li><a href="/about.html">About Erik</a></li>
-            </ul>
-          </div><!-- .topsearch -->
-        </div><!-- .site -->
-      </div><!-- #header -->
-    </div><!-- #header-wrapper -->
-    <div id="wrapper">
-      <div id="content" class="site">
+  <header>
+    <nav>
+      <a class="logo" href="/">
+        <svg width="28" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 6L1.5 12 7 18M17 2L11 22M21 6L26.5 12 21 18"/>
+        </svg>
+        Erik's Code
+      </a>
+      <a href="/about.html">About Erik</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Making a Small "Star Attraction" Game with Gemini 2.0 Flash</h1>
 
-        <h1>Making a Small "Star Attraction" Game with Gemini 2.0 Flash</h1>
-
-<em>Date: 09 Feb 2025</em><br>
-<em>Author: Erik Dubbelboer</em>
+<p class="byline">Erik Dubbelboer · <time datetime="2025-02-09">09 Feb 2025</time></p>
 
 <p>This is an experiment to recreate the basics of <a href="https://store.steampowered.com/app/1519770/nbody/" target="_blank">Sokpop’s n-body</a> game, in HTML5 canvas using, the new Gemini 2.0 Flash. The game is a simple physics-based game where you shoot a comet towards a target while other stars or suns attract the comet you shoot. The game is simple but has a nice feel to it.</p>
 
@@ -323,6 +331,9 @@ The respawning over and over seems to happen when the amount of shots I have lef
 <p>It was a fun experiment to see how far I could get with just a few prompts, and not doing anything with code myself. The game is simple, but has a nice feel to it. I hope you enjoyed this little journey through the development of this small game with Gemini 2.0 Flash.</p>
 
 
+<a class="all-posts" href="/">← All posts</a>
+<script src="/post.js" defer></script>
+
 <div id=disqus_thread></div>
 <script>
   var disqus_shortname = 'erikscode';
@@ -337,10 +348,7 @@ The respawning over and over seems to happen when the amount of shots I have lef
 <a href="https://disqus.com" class=dsq-brlink>comments powered by <span class=logo-disqus>Disqus</span></a>
 
 
-
-      </div><!-- #content -->
-    </div><!-- #wrapper -->
-  </div><!-- #main -->
+  </main>
 
   <script>
     (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
