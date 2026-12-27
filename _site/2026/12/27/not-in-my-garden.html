@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset=utf-8>
+
+<title>Making a 3D tower defense game with Codex and Claude - Erik's Code</title>
+
+<meta name=keywords content="tower defense game codex claude ai llm gamedev game development playtesting typescript webgl">
+
+
+<link href="/css/common.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/css/pygments.css" media="screen" rel="stylesheet" type="text/css">
+</head>  
+<body>
+  <div id="main">
+    <div id="header-wrapper">
+      <div id="header" class="basic" >
+        <div class="site">
+          <a class="logo" href="/"><h2>Erik's Code</h2></a>
+          <div class="topsearch">
+            <ul class="nav logged_out">
+              <li><a href="/about.html">About Erik</a></li>
+            </ul>
+          </div><!-- .topsearch -->
+        </div><!-- .site -->
+      </div><!-- #header -->
+    </div><!-- #header-wrapper -->
+    <div id="wrapper">
+      <div id="content" class="site">
+
+        <h1>Making a 3D tower defense game with Codex and Claude</h1>
+
+<em>Date: 27 Dec 2026</em><br>
+<em>Author: Erik Dubbelboer</em>
+
+<p>Last year I <a href="/2025/02/09/attraction-game-gemini.html">made a small game with Gemini</a>. I didn’t look at the code until the end.</p>
+
+<p>This time I wanted to see how far I could get making a bigger game from scratch using Codex and Claude together, without looking at the code at all. I was also wondering what each of them was good at.</p>
+
+<p>The result so far is <a href="https://dubbelboer.com/not-in-my-garden/">Not in my garden!</a>, a 3D browser tower defense game where you can still <a href="https://dubbelboer.com/not-in-my-garden/maze/">change the maze</a> while the robots are walking through it.</p>
+
+<video class="resizeimg" controls="" playsinline="" preload="none" poster="/images/not-in-my-garden.webp">
+  <source src="/videos/not-in-my-garden.mp4" type="video/mp4" />
+</video>
+
+<h2 id="the-first-minute-of-gameplay">The first minute of gameplay</h2>
+
+<p>I think I’ve spent more time on the first minute of the game than most people spend playing it :)</p>
+
+<p>I had Claude change the start of the game and asked Codex to check the changes. In its simulations lowering the cost of the second upgrade from 16 to 15 XP reduced the median wait from 15.5 to 5.4 seconds. Why? The first wave gives you 23 XP and the first upgrade costs 8. At 16 you’re one robot short and have to wait for the next wave.</p>
+
+<p>Codex also noticed a player in the <a href="https://developers.poki.com/guide/playtesting">Poki Playtest videos</a> who spent 16 seconds trying to plant something and then gave up. To fix this we added hints that show where to plant.</p>
+
+<p><a href="/images/not-in-my-garden-player-fit.png"><img src="/images/not-in-my-garden-player-fit.png" alt="Poki for Developers dashboard showing average playtime across seven Player Fit tests" class="resizeimg" /></a></p>
+
+<p>As you can see the average playtime went from 3m 36s to 6m 59s. The test at the top was still running when I took the screenshot. We changed quite some things in between so I can’t really say how much that 1 XP helped :)</p>
+
+<h2 id="generating-game-music-with-ai">Generating game music with AI</h2>
+
+<p>I asked Codex to watch a couple of playtests and generate 4 different songs that fit the game. What I really liked was that it also wrote a simple HTML page where I could watch a recording of the game and press 1, 2, 3 or 4 to switch between the songs.</p>
+
+<p>The one I liked most for the menu was a bit too relaxing for when you’re being attacked by a lot of robots. So I asked for 4 more variations. Getting the transition to sound right when pressing Play took a couple of tries.</p>
+
+<h2 id="final-thoughts">Final Thoughts</h2>
+
+<p>So which one would I use to make another game? Both :)</p>
+
+<p>In my experience Opus is still better at making a game with a nice feel that is fun to play. Astra is better at generating audio and reviewing Poki Playtest videos. One thing I would do again next time is have one make a change and ask the other to find out what I broke.</p>
+
+
+<div id=disqus_thread></div>
+<script>
+  var disqus_shortname = 'erikscode';
+
+  (function() {
+      var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
+      dsq.src = 'https://' + disqus_shortname + '.disqus.com/embed.js';
+      (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+  })();
+</script>
+<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+<a href="https://disqus.com" class=dsq-brlink>comments powered by <span class=logo-disqus>Disqus</span></a>
+
+
+
+      </div><!-- #content -->
+    </div><!-- #wrapper -->
+  </div><!-- #main -->
+
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+    ga('create', 'UA-7915266-3', 'dubbelboer.com');
+    ga('send', 'pageview');
+  </script>
+</body>
+</html>

@@ -3,7 +3,7 @@
   <title>Erik's Code</title>
   <link href="https://blog.dubbelboer.com/atom.xml" rel="self" />
   <link href="https://blog.dubbelboer.com/" />
-  <updated>2025-02-10T01:40:56+00:00</updated>
+  <updated>2026-12-27T02:49:23+00:00</updated>
   <id>https://blog.dubbelboer.com/</id>
   <author>
     <name>Erik Dubbelboer</name>
@@ -11,6 +11,47 @@
   </author>
  
   
+  <entry>
+    <title>Making a 3D tower defense game with Codex and Claude</title>
+    <link href="https://blog.dubbelboer.com/2026/12/27/not-in-my-garden.html"/>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <id>https://blog.dubbelboer.com/2026/12/27/not-in-my-garden</id>
+    <content type="html">&lt;p&gt;Last year I &lt;a href=&quot;/2025/02/09/attraction-game-gemini.html&quot;&gt;made a small game with Gemini&lt;/a&gt;. I didn’t look at the code until the end.&lt;/p&gt;
+
+&lt;p&gt;This time I wanted to see how far I could get making a bigger game from scratch using Codex and Claude together, without looking at the code at all. I was also wondering what each of them was good at.&lt;/p&gt;
+
+&lt;p&gt;The result so far is &lt;a href=&quot;https://dubbelboer.com/not-in-my-garden/&quot;&gt;Not in my garden!&lt;/a&gt;, a 3D browser tower defense game where you can still &lt;a href=&quot;https://dubbelboer.com/not-in-my-garden/maze/&quot;&gt;change the maze&lt;/a&gt; while the robots are walking through it.&lt;/p&gt;
+
+&lt;video class=&quot;resizeimg&quot; controls=&quot;&quot; playsinline=&quot;&quot; preload=&quot;none&quot; poster=&quot;/images/not-in-my-garden.webp&quot;&gt;
+  &lt;source src=&quot;/videos/not-in-my-garden.mp4&quot; type=&quot;video/mp4&quot; /&gt;
+&lt;/video&gt;
+
+&lt;h2 id=&quot;the-first-minute-of-gameplay&quot;&gt;The first minute of gameplay&lt;/h2&gt;
+
+&lt;p&gt;I think I’ve spent more time on the first minute of the game than most people spend playing it :)&lt;/p&gt;
+
+&lt;p&gt;I had Claude change the start of the game and asked Codex to check the changes. In its simulations lowering the cost of the second upgrade from 16 to 15 XP reduced the median wait from 15.5 to 5.4 seconds. Why? The first wave gives you 23 XP and the first upgrade costs 8. At 16 you’re one robot short and have to wait for the next wave.&lt;/p&gt;
+
+&lt;p&gt;Codex also noticed a player in the &lt;a href=&quot;https://developers.poki.com/guide/playtesting&quot;&gt;Poki Playtest videos&lt;/a&gt; who spent 16 seconds trying to plant something and then gave up. To fix this we added hints that show where to plant.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;/images/not-in-my-garden-player-fit.png&quot;&gt;&lt;img src=&quot;/images/not-in-my-garden-player-fit.png&quot; alt=&quot;Poki for Developers dashboard showing average playtime across seven Player Fit tests&quot; class=&quot;resizeimg&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;As you can see the average playtime went from 3m 36s to 6m 59s. The test at the top was still running when I took the screenshot. We changed quite some things in between so I can’t really say how much that 1 XP helped :)&lt;/p&gt;
+
+&lt;h2 id=&quot;generating-game-music-with-ai&quot;&gt;Generating game music with AI&lt;/h2&gt;
+
+&lt;p&gt;I asked Codex to watch a couple of playtests and generate 4 different songs that fit the game. What I really liked was that it also wrote a simple HTML page where I could watch a recording of the game and press 1, 2, 3 or 4 to switch between the songs.&lt;/p&gt;
+
+&lt;p&gt;The one I liked most for the menu was a bit too relaxing for when you’re being attacked by a lot of robots. So I asked for 4 more variations. Getting the transition to sound right when pressing Play took a couple of tries.&lt;/p&gt;
+
+&lt;h2 id=&quot;final-thoughts&quot;&gt;Final Thoughts&lt;/h2&gt;
+
+&lt;p&gt;So which one would I use to make another game? Both :)&lt;/p&gt;
+
+&lt;p&gt;In my experience Opus is still better at making a game with a nice feel that is fun to play. Astra is better at generating audio and reviewing Poki Playtest videos. One thing I would do again next time is have one make a change and ask the other to find out what I broke.&lt;/p&gt;
+</content>
+  </entry>
+
   <entry>
     <title>Making a Small "Star Attraction" Game with Gemini 2.0 Flash</title>
     <link href="https://blog.dubbelboer.com/2025/02/09/attraction-game-gemini.html"/>
